@@ -1,0 +1,62 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: wheat;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+form, div {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 20px;
+  background: red;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+h4 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  color: #444;
+}
+
+h2 {
+  font-size: 18px;
+  color: #222;
+  margin-top: 10px;
+}
+
+input[type="text"],
+input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="file"]:focus {
+  border: 1px solid rgb(143, 10, 76);
+}
+
+
+button {
+  background-color: #4a90e2;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #357abd;
+}
